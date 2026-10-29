@@ -6,7 +6,7 @@
 
 | Total Problems | Topics |
 |---|---|
-| 18 | 11 |
+| 19 | 11 |
 
 ---
 
@@ -18,8 +18,8 @@
 - [data structures](#data-structures) (1)
 - [games](#games) (1)
 - [greedy](#greedy) (12)
-- [implementation](#implementation) (5)
-- [math](#math) (7)
+- [implementation](#implementation) (6)
+- [math](#math) (8)
 - [number theory](#number-theory) (4)
 - [sortings](#sortings) (2)
 - [strings](#strings) (2)
@@ -83,6 +83,7 @@
 
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
+| 1624B | [Make AP](https://codeforces.com/contest/1624/problem/B) | 900 | [Java 21](https://github.com/KeshavGhatia/CodeForces-Solutions-in-JAVA/blob/HEAD/1624/B%20-%20Make%20AP/solution.java) |
 | 1675B | [Make It Increasing](https://codeforces.com/contest/1675/problem/B) | 900 | [Java 21](https://github.com/KeshavGhatia/CodeForces-Solutions-in-JAVA/blob/HEAD/1675/B%20-%20Make%20It%20Increasing/solution.java) |
 | 1807D | [Odd Queries](https://codeforces.com/contest/1807/problem/D) | 900 | [Java 21](https://github.com/KeshavGhatia/CodeForces-Solutions-in-JAVA/blob/HEAD/1807/D%20-%20Odd%20Queries/solution.java) |
 | 1850D | [Balanced Round](https://codeforces.com/contest/1850/problem/D) | 900 | [Java 21](https://github.com/KeshavGhatia/CodeForces-Solutions-in-JAVA/blob/HEAD/1850/D%20-%20Balanced%20Round/solution.java) |
@@ -93,6 +94,7 @@
 
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
+| 1624B | [Make AP](https://codeforces.com/contest/1624/problem/B) | 900 | [Java 21](https://github.com/KeshavGhatia/CodeForces-Solutions-in-JAVA/blob/HEAD/1624/B%20-%20Make%20AP/solution.java) |
 | 1679A | [AvtoBus](https://codeforces.com/contest/1679/problem/A) | 900 | [Java 21](https://github.com/KeshavGhatia/CodeForces-Solutions-in-JAVA/blob/HEAD/1679/A%20-%20AvtoBus/solution.java) |
 | 1726A | [Mainak and Array](https://codeforces.com/contest/1726/problem/A) | 900 | [Java 21](https://github.com/KeshavGhatia/CodeForces-Solutions-in-JAVA/blob/HEAD/1726/A%20-%20Mainak%20and%20Array/solution.java) |
 | 1794B | [Not Dividing](https://codeforces.com/contest/1794/problem/B) | 900 | [Java 21](https://github.com/KeshavGhatia/CodeForces-Solutions-in-JAVA/blob/HEAD/1794/B%20-%20Not%20Dividing/solution.java) |
