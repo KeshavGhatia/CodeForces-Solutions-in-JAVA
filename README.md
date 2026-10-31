@@ -6,7 +6,7 @@
 
 | Total Problems | Topics |
 |---|---|
-| 31 | 14 |
+| 32 | 14 |
 
 ---
 
@@ -25,7 +25,7 @@
 - [math](#math) (17)
 - [number theory](#number-theory) (6)
 - [sortings](#sortings) (2)
-- [strings](#strings) (3)
+- [strings](#strings) (4)
 
 ---
 
@@ -168,6 +168,7 @@
 | 1606A | [AB Balance](https://codeforces.com/contest/1606/problem/A) | 900 | [Java 21](https://github.com/KeshavGhatia/CodeForces-Solutions-in-JAVA/blob/HEAD/1606/A%20-%20AB%20Balance/solution.java) |
 | 1883B | [Chemistry](https://codeforces.com/contest/1883/problem/B) | 900 | [Java 21](https://github.com/KeshavGhatia/CodeForces-Solutions-in-JAVA/blob/HEAD/1883/B%20-%20Chemistry/solution.java) |
 | 1900A | [Cover in Water](https://codeforces.com/contest/1900/problem/A) | 800 | [Java 21](https://github.com/KeshavGhatia/CodeForces-Solutions-in-JAVA/blob/HEAD/1900/A%20-%20Cover%20in%20Water/solution.java) |
+| 1913B | [Swap and Delete](https://codeforces.com/contest/1913/problem/B) | 1000 | [Java 21](https://github.com/KeshavGhatia/CodeForces-Solutions-in-JAVA/blob/HEAD/1913/B%20-%20Swap%20and%20Delete/solution.java) |
 
 ---
 
