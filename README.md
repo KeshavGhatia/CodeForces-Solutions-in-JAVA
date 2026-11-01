@@ -6,7 +6,7 @@
 
 | Total Problems | Topics |
 |---|---|
-| 34 | 14 |
+| 36 | 15 |
 
 ---
 
@@ -14,18 +14,19 @@
 
 - [bitmasks](#bitmasks) (1)
 - [brute force](#brute-force) (6)
-- [combinatorics](#combinatorics) (2)
+- [combinatorics](#combinatorics) (3)
 - [constructive algorithms](#constructive-algorithms) (6)
 - [data structures](#data-structures) (2)
 - [dfs and similar](#dfs-and-similar) (1)
 - [dp](#dp) (1)
 - [games](#games) (2)
-- [greedy](#greedy) (18)
+- [greedy](#greedy) (19)
 - [implementation](#implementation) (6)
-- [math](#math) (18)
+- [math](#math) (20)
 - [number theory](#number-theory) (6)
-- [sortings](#sortings) (4)
+- [sortings](#sortings) (5)
 - [strings](#strings) (4)
+- [two pointers](#two-pointers) (1)
 
 ---
 
@@ -51,6 +52,7 @@
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
 | 1582B | [Luntik and Subsequences](https://codeforces.com/contest/1582/problem/B) | 900 | [Java 21](https://github.com/KeshavGhatia/CodeForces-Solutions-in-JAVA/blob/HEAD/1582/B%20-%20Luntik%20and%20Subsequences/solution.java) |
+| 1840C | [Ski Resort](https://codeforces.com/contest/1840/problem/C) | 1000 | [Java 21](https://github.com/KeshavGhatia/CodeForces-Solutions-in-JAVA/blob/HEAD/1840/C%20-%20Ski%20Resort/solution.java) |
 | 1855B | [Longest Divisors Interval](https://codeforces.com/contest/1855/problem/B) | 900 | [Java 21](https://github.com/KeshavGhatia/CodeForces-Solutions-in-JAVA/blob/HEAD/1855/B%20-%20Longest%20Divisors%20Interval/solution.java) |
 
 ### constructive algorithms
@@ -106,6 +108,7 @@
 | 1726A | [Mainak and Array](https://codeforces.com/contest/1726/problem/A) | 900 | [Java 21](https://github.com/KeshavGhatia/CodeForces-Solutions-in-JAVA/blob/HEAD/1726/A%20-%20Mainak%20and%20Array/solution.java) |
 | 1794B | [Not Dividing](https://codeforces.com/contest/1794/problem/B) | 900 | [Java 21](https://github.com/KeshavGhatia/CodeForces-Solutions-in-JAVA/blob/HEAD/1794/B%20-%20Not%20Dividing/solution.java) |
 | 1837B | [Comparison String](https://codeforces.com/contest/1837/problem/B) | 900 | [Java 21](https://github.com/KeshavGhatia/CodeForces-Solutions-in-JAVA/blob/HEAD/1837/B%20-%20Comparison%20String/solution.java) |
+| 1849B | [Monsters](https://codeforces.com/contest/1849/problem/B) | 1000 | [Java 21](https://github.com/KeshavGhatia/CodeForces-Solutions-in-JAVA/blob/HEAD/1849/B%20-%20Monsters/solution.java) |
 | 1850D | [Balanced Round](https://codeforces.com/contest/1850/problem/D) | 900 | [Java 21](https://github.com/KeshavGhatia/CodeForces-Solutions-in-JAVA/blob/HEAD/1850/D%20-%20Balanced%20Round/solution.java) |
 | 1855B | [Longest Divisors Interval](https://codeforces.com/contest/1855/problem/B) | 900 | [Java 21](https://github.com/KeshavGhatia/CodeForces-Solutions-in-JAVA/blob/HEAD/1855/B%20-%20Longest%20Divisors%20Interval/solution.java) |
 | 1859B | [Olya and Game with Arrays](https://codeforces.com/contest/1859/problem/B) | 1000 | [Java 21](https://github.com/KeshavGhatia/CodeForces-Solutions-in-JAVA/blob/HEAD/1859/B%20-%20Olya%20and%20Game%20with%20Arrays/solution.java) |
@@ -142,6 +145,8 @@
 | 1726A | [Mainak and Array](https://codeforces.com/contest/1726/problem/A) | 900 | [Java 21](https://github.com/KeshavGhatia/CodeForces-Solutions-in-JAVA/blob/HEAD/1726/A%20-%20Mainak%20and%20Array/solution.java) |
 | 1794B | [Not Dividing](https://codeforces.com/contest/1794/problem/B) | 900 | [Java 21](https://github.com/KeshavGhatia/CodeForces-Solutions-in-JAVA/blob/HEAD/1794/B%20-%20Not%20Dividing/solution.java) |
 | 1828B | [Permutation Swap](https://codeforces.com/contest/1828/problem/B) | 900 | [Java 21](https://github.com/KeshavGhatia/CodeForces-Solutions-in-JAVA/blob/HEAD/1828/B%20-%20Permutation%20Swap/solution.java) |
+| 1840C | [Ski Resort](https://codeforces.com/contest/1840/problem/C) | 1000 | [Java 21](https://github.com/KeshavGhatia/CodeForces-Solutions-in-JAVA/blob/HEAD/1840/C%20-%20Ski%20Resort/solution.java) |
+| 1849B | [Monsters](https://codeforces.com/contest/1849/problem/B) | 1000 | [Java 21](https://github.com/KeshavGhatia/CodeForces-Solutions-in-JAVA/blob/HEAD/1849/B%20-%20Monsters/solution.java) |
 | 1855B | [Longest Divisors Interval](https://codeforces.com/contest/1855/problem/B) | 900 | [Java 21](https://github.com/KeshavGhatia/CodeForces-Solutions-in-JAVA/blob/HEAD/1855/B%20-%20Longest%20Divisors%20Interval/solution.java) |
 | 1859B | [Olya and Game with Arrays](https://codeforces.com/contest/1859/problem/B) | 1000 | [Java 21](https://github.com/KeshavGhatia/CodeForces-Solutions-in-JAVA/blob/HEAD/1859/B%20-%20Olya%20and%20Game%20with%20Arrays/solution.java) |
 | 1878C | [Vasilije in Cacak](https://codeforces.com/contest/1878/problem/C) | 900 | [Java 21](https://github.com/KeshavGhatia/CodeForces-Solutions-in-JAVA/blob/HEAD/1878/C%20-%20Vasilije%20in%20Cacak/solution.java) |
@@ -163,6 +168,7 @@
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
 | 1665B | [Array Cloning Technique](https://codeforces.com/contest/1665/problem/B) | 900 | [Java 21](https://github.com/KeshavGhatia/CodeForces-Solutions-in-JAVA/blob/HEAD/1665/B%20-%20Array%20Cloning%20Technique/solution.java) |
+| 1849B | [Monsters](https://codeforces.com/contest/1849/problem/B) | 1000 | [Java 21](https://github.com/KeshavGhatia/CodeForces-Solutions-in-JAVA/blob/HEAD/1849/B%20-%20Monsters/solution.java) |
 | 1850D | [Balanced Round](https://codeforces.com/contest/1850/problem/D) | 900 | [Java 21](https://github.com/KeshavGhatia/CodeForces-Solutions-in-JAVA/blob/HEAD/1850/D%20-%20Balanced%20Round/solution.java) |
 | 1859B | [Olya and Game with Arrays](https://codeforces.com/contest/1859/problem/B) | 1000 | [Java 21](https://github.com/KeshavGhatia/CodeForces-Solutions-in-JAVA/blob/HEAD/1859/B%20-%20Olya%20and%20Game%20with%20Arrays/solution.java) |
 | 1876A | [Helmets in Night Light](https://codeforces.com/contest/1876/problem/A) | 1000 | [Java 21](https://github.com/KeshavGhatia/CodeForces-Solutions-in-JAVA/blob/HEAD/1876/A%20-%20Helmets%20in%20Night%20Light/solution.java) |
@@ -175,6 +181,12 @@
 | 1883B | [Chemistry](https://codeforces.com/contest/1883/problem/B) | 900 | [Java 21](https://github.com/KeshavGhatia/CodeForces-Solutions-in-JAVA/blob/HEAD/1883/B%20-%20Chemistry/solution.java) |
 | 1900A | [Cover in Water](https://codeforces.com/contest/1900/problem/A) | 800 | [Java 21](https://github.com/KeshavGhatia/CodeForces-Solutions-in-JAVA/blob/HEAD/1900/A%20-%20Cover%20in%20Water/solution.java) |
 | 1913B | [Swap and Delete](https://codeforces.com/contest/1913/problem/B) | 1000 | [Java 21](https://github.com/KeshavGhatia/CodeForces-Solutions-in-JAVA/blob/HEAD/1913/B%20-%20Swap%20and%20Delete/solution.java) |
+
+### two pointers
+
+| # | Problem | Difficulty | Solution |
+|---|---------|------------|----------|
+| 1840C | [Ski Resort](https://codeforces.com/contest/1840/problem/C) | 1000 | [Java 21](https://github.com/KeshavGhatia/CodeForces-Solutions-in-JAVA/blob/HEAD/1840/C%20-%20Ski%20Resort/solution.java) |
 
 ---
 
