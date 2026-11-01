@@ -16,14 +16,13 @@ public class Main {
                 arr[i]=fs.nextLong();
             }
         int left=0,right=0;
-        long x=0,tot=0,cnt=0;
+        long x=0,cnt=0;
  
         while(right<n){
             if(arr[right] > q){
                 x=(long)(right-left);
                 if(x >= k){
-                    tot=x*(x+1)/2;
-                    cnt += tot-(x*(k-1)-((k-1)*(k-2)/2));
+                    cnt += (x-k+1)*(x-k+2)/2;
                 }
             left=right+1;
         }
@@ -32,8 +31,7 @@ public class Main {
 if(right == n){
     x=(long)(right-left);
     if(x >= k){
-        tot=x*(x+1)/2;
-        cnt += tot-(x*(k-1)-((k-1)*(k-2)/2));
+        cnt += (x-k+1)*(x-k+2)/2;
     }
 }
 out.println(cnt);
