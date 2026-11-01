@@ -6,12 +6,13 @@
 
 | Total Problems | Topics |
 |---|---|
-| 39 | 15 |
+| 40 | 16 |
 
 ---
 
 ## 📂 Topic-Wise Problems
 
+- [binary search](#binary-search) (1)
 - [bitmasks](#bitmasks) (1)
 - [brute force](#brute-force) (7)
 - [combinatorics](#combinatorics) (3)
@@ -21,14 +22,20 @@
 - [dp](#dp) (1)
 - [games](#games) (2)
 - [greedy](#greedy) (21)
-- [implementation](#implementation) (6)
+- [implementation](#implementation) (7)
 - [math](#math) (21)
 - [number theory](#number-theory) (7)
 - [sortings](#sortings) (5)
 - [strings](#strings) (5)
-- [two pointers](#two-pointers) (1)
+- [two pointers](#two-pointers) (2)
 
 ---
+
+### binary search
+
+| # | Problem | Difficulty | Solution |
+|---|---------|------------|----------|
+| 1744C | [Traffic Light](https://codeforces.com/contest/1744/problem/C) | 1000 | [Java 21](https://github.com/KeshavGhatia/CodeForces-Solutions-in-JAVA/blob/HEAD/1744/C%20-%20Traffic%20Light/solution.java) |
 
 ### bitmasks
 
@@ -126,6 +133,7 @@
 |---|---------|------------|----------|
 | 1624B | [Make AP](https://codeforces.com/contest/1624/problem/B) | 900 | [Java 21](https://github.com/KeshavGhatia/CodeForces-Solutions-in-JAVA/blob/HEAD/1624/B%20-%20Make%20AP/solution.java) |
 | 1675B | [Make It Increasing](https://codeforces.com/contest/1675/problem/B) | 900 | [Java 21](https://github.com/KeshavGhatia/CodeForces-Solutions-in-JAVA/blob/HEAD/1675/B%20-%20Make%20It%20Increasing/solution.java) |
+| 1744C | [Traffic Light](https://codeforces.com/contest/1744/problem/C) | 1000 | [Java 21](https://github.com/KeshavGhatia/CodeForces-Solutions-in-JAVA/blob/HEAD/1744/C%20-%20Traffic%20Light/solution.java) |
 | 1807D | [Odd Queries](https://codeforces.com/contest/1807/problem/D) | 900 | [Java 21](https://github.com/KeshavGhatia/CodeForces-Solutions-in-JAVA/blob/HEAD/1807/D%20-%20Odd%20Queries/solution.java) |
 | 1850D | [Balanced Round](https://codeforces.com/contest/1850/problem/D) | 900 | [Java 21](https://github.com/KeshavGhatia/CodeForces-Solutions-in-JAVA/blob/HEAD/1850/D%20-%20Balanced%20Round/solution.java) |
 | 1900A | [Cover in Water](https://codeforces.com/contest/1900/problem/A) | 800 | [Java 21](https://github.com/KeshavGhatia/CodeForces-Solutions-in-JAVA/blob/HEAD/1900/A%20-%20Cover%20in%20Water/solution.java) |
@@ -193,6 +201,7 @@
 
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
+| 1744C | [Traffic Light](https://codeforces.com/contest/1744/problem/C) | 1000 | [Java 21](https://github.com/KeshavGhatia/CodeForces-Solutions-in-JAVA/blob/HEAD/1744/C%20-%20Traffic%20Light/solution.java) |
 | 1840C | [Ski Resort](https://codeforces.com/contest/1840/problem/C) | 1000 | [Java 21](https://github.com/KeshavGhatia/CodeForces-Solutions-in-JAVA/blob/HEAD/1840/C%20-%20Ski%20Resort/solution.java) |
 
 ---
