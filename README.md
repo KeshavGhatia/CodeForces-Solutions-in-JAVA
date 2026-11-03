@@ -6,7 +6,7 @@
 
 | Total Problems | Topics |
 |---|---|
-| 41 | 16 |
+| 42 | 16 |
 
 ---
 
@@ -22,12 +22,12 @@
 - [dp](#dp) (1)
 - [games](#games) (2)
 - [greedy](#greedy) (22)
-- [implementation](#implementation) (7)
+- [implementation](#implementation) (8)
 - [math](#math) (21)
 - [number theory](#number-theory) (7)
 - [sortings](#sortings) (6)
 - [strings](#strings) (5)
-- [two pointers](#two-pointers) (2)
+- [two pointers](#two-pointers) (3)
 
 ---
 
@@ -135,6 +135,7 @@
 |---|---------|------------|----------|
 | 1624B | [Make AP](https://codeforces.com/contest/1624/problem/B) | 900 | [Java 21](https://github.com/KeshavGhatia/CodeForces-Solutions-in-JAVA/blob/HEAD/1624/B%20-%20Make%20AP/solution.java) |
 | 1675B | [Make It Increasing](https://codeforces.com/contest/1675/problem/B) | 900 | [Java 21](https://github.com/KeshavGhatia/CodeForces-Solutions-in-JAVA/blob/HEAD/1675/B%20-%20Make%20It%20Increasing/solution.java) |
+| 1690D | [Black and White Stripe](https://codeforces.com/contest/1690/problem/D) | 1000 | [Java 21](https://github.com/KeshavGhatia/CodeForces-Solutions-in-JAVA/blob/HEAD/1690/D%20-%20Black%20and%20White%20Stripe/solution.java) |
 | 1744C | [Traffic Light](https://codeforces.com/contest/1744/problem/C) | 1000 | [Java 21](https://github.com/KeshavGhatia/CodeForces-Solutions-in-JAVA/blob/HEAD/1744/C%20-%20Traffic%20Light/solution.java) |
 | 1807D | [Odd Queries](https://codeforces.com/contest/1807/problem/D) | 900 | [Java 21](https://github.com/KeshavGhatia/CodeForces-Solutions-in-JAVA/blob/HEAD/1807/D%20-%20Odd%20Queries/solution.java) |
 | 1850D | [Balanced Round](https://codeforces.com/contest/1850/problem/D) | 900 | [Java 21](https://github.com/KeshavGhatia/CodeForces-Solutions-in-JAVA/blob/HEAD/1850/D%20-%20Balanced%20Round/solution.java) |
@@ -204,6 +205,7 @@
 
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
+| 1690D | [Black and White Stripe](https://codeforces.com/contest/1690/problem/D) | 1000 | [Java 21](https://github.com/KeshavGhatia/CodeForces-Solutions-in-JAVA/blob/HEAD/1690/D%20-%20Black%20and%20White%20Stripe/solution.java) |
 | 1744C | [Traffic Light](https://codeforces.com/contest/1744/problem/C) | 1000 | [Java 21](https://github.com/KeshavGhatia/CodeForces-Solutions-in-JAVA/blob/HEAD/1744/C%20-%20Traffic%20Light/solution.java) |
 | 1840C | [Ski Resort](https://codeforces.com/contest/1840/problem/C) | 1000 | [Java 21](https://github.com/KeshavGhatia/CodeForces-Solutions-in-JAVA/blob/HEAD/1840/C%20-%20Ski%20Resort/solution.java) |
 
