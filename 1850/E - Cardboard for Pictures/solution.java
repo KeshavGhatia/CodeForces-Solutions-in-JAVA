@@ -9,18 +9,24 @@ public class Main {
         int t = fs.nextInt();
         while (t-- > 0) {
             int n=fs.nextInt();
-            BigInteger c=BigInteger.valueOf(fs.nextLong());
-            BigInteger sum=BigInteger.ZERO;
-            BigInteger sq_sum=BigInteger.ZERO;
+            long c=fs.nextLong();
+            long sum=0,sq_sum=0;
             for(int i=0;i<n;i++){
-                BigInteger curr=BigInteger.valueOf(fs.nextLong());
-                sum=sum.add(curr);
-                sq_sum=sq_sum.add(curr.multiply(curr));
+                long curr=fs.nextLong();
+                sum+=curr;
+                sq_sum+=curr*curr;
             }
-        BigInteger N=BigInteger.valueOf(n);
-        BigInteger disc= sum.multiply(sum).subtract(N.multiply(sq_sum.subtract(c)));
-        BigInteger ans=disc.sqrt().subtract(sum).divide(BigInteger.TWO.multiply(N));
-        out.println(ans);
+            long left=0,right=(long)Math.sqrt((double)c/(4L*n))+1,mid=1;
+            while(left<=right){
+                mid=left+(right-left)/2;
+                long cur=(long)(sq_sum+1L*4*n*(1L*mid*mid)+1L*4*mid*sum);
+                if(cur==c){
+                    break;
+                }
+                else if(cur>c) right=mid-1;
+                else left=mid+1;
+            }
+        out.println(mid);
     }
  
 out.flush();
